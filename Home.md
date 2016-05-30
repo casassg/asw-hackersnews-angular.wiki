@@ -1,3 +1,4 @@
+[getAsks](https://drive.google.com/open?id=0B-M_dA74NySeN2VCRXRRX3RGdUU)
 # Disseny intern Hackernews Angular app
 
 ## Components
