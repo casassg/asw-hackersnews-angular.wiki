@@ -3,7 +3,7 @@
 ## Components
 
 Tal i com vam establir a la primera entrega, definim el següent domini de l’aplicació:     
-![Models](/master/images/Models.png)
+![Models](https://github.com/casassg/asw-hackersnews-angular/raw/master/images/models.png)
 En base a aquest model, per tal de consumir les diferents funcionalitats implementades a l’API, definim dos services per establir les comunicacions mitjançant les diferents crides: ContributionService i UserService.    
 //IMATGE 2    
 Els diferents components implementats per consumir aquestes funcionalitats i generar el client són els següents:   
