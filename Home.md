@@ -1,4 +1,4 @@
- # Disseny intern Hackernews Angular app
+# Disseny intern Hackernews Angular app
 
 ## Components
 
