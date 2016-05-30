@@ -1,4 +1,3 @@
-![getAsks](https://drive.google.com/open?id=0B-M_dA74NySeN2VCRXRRX3RGdUU)[getAsks](https://drive.google.com/open?id=0B-M_dA74NySeN2VCRXRRX3RGdUU)
 # Disseny intern Hackernews Angular app
 
 ## Components
@@ -25,4 +24,4 @@ Quan l’usuari genera un dels esdeveniments definits al document HTML d’un de
 Un cop el servei ha rebut la petició, aquest s’encarrega de generar la crida a l’API amb la informació rebuda. Aquesta crida, que es realitza de forma asíncrona, genera els resultats pertinents, i un cop finalitzada, retorna la resposta rebuda de l’API (ja sigui el resultat esperat o un error).     
 El component rep el resultat, i en funció de la funcionalitat definida processa i realitza les operacions, comprovacions i accions pertinents.    
 
-///IMATGES 3,4 5
+![Submits](http://imgur.com/Nlk0Tym)
